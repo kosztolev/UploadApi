@@ -1,4 +1,5 @@
 using Scalar;
+using Scalar.AspNetCore;
 namespace UploadFiles
 {
     public class Program
